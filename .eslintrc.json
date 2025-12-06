@@ -1,0 +1,12 @@
+{
+  "root": true,
+  "env": {"node": true, "es2022": true},
+  "plugins": ["unused-imports", "import"],
+  "extends": ["eslint:recommended", "plugin:import/recommended", "prettier"],
+  "parserOptions": {"sourceType": "module", "ecmaVersion": "latest"},
+  "rules": {
+    "unused-imports/no-unused-imports": "error",
+    "no-console": "warn",
+    "import/order": ["warn", {"newlines-between": "always", "alphabetize": {"order": "asc"}}]
+  }
+}
